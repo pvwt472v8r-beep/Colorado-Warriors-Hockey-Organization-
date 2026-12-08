@@ -46,3 +46,10 @@ range for an undated event). The first three events whose end dates have not
 passed in Colorado are displayed automatically. The complete season stays
 available under "View full season". Update or remove tentative events as
 details are confirmed, and replace the season list when the calendar changes.
+
+## Updating the sponsorship package
+
+Replace the PDF in `documents` and update its links, season and contact details
+in `sponsorship.html` when a new packet is available. The current packet lists
+a different email address, so the page directs inquiries to the fundraising
+address supplied for the website.
