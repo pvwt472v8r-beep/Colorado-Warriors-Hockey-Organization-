@@ -4,15 +4,11 @@ const contactCc = document.querySelector('#contact-cc');
 const contactSubmit = contactForm.querySelector('button[type="submit"]');
 
 const contactRoutes = {
-  'Playing hockey': {
-    to: 'Stephan@coloradowarriorshockey.org',
-    cc: 'HockeyOperations@Coloradowarriorshockey.org'
-  },
   'Volunteering': { to: 'DirectorofBusinessOps@coloradowarriorshockey.org' },
   'Sponsoring the team': { to: 'DirectorofFundraising@coloradowarriorshockey.org' },
   'Donating': { to: 'DirectorofFundraising@coloradowarriorshockey.org' },
   'Something else': {
-    to: 'Stephan@coloradowarriorshockey.org',
+    to: 'admin@coloradowarriorshockey.org',
     cc: 'HockeyOperations@Coloradowarriorshockey.org'
   }
 };

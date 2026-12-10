@@ -75,7 +75,10 @@ document.querySelector('[data-footer]').outerHTML = `
     </div>
   </section>
   <div class="container footer-bottom">
-    <p class="copyright">&copy; 2026 Colorado Warriors Hockey · 501(c)(3) nonprofit</p>
+    <div>
+      <p class="copyright">&copy; 2026 Colorado Warriors Hockey · 501(c)(3) nonprofit</p>
+      <p>Address: Coming soon<br>EIN: Coming soon<br>Tax forms: Coming soon</p>
+    </div>
     <img class="footer-logo" src="image/Warriors Logo.jpg" alt="Colorado Warriors Hockey logo">
   </div>
   <p class="container site-credit">Website designed and managed by <a href="https://urbaninterface.it.com/">Urban Interface</a></p>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Player Intake | Colorado Warriors Hockey</title>
+  <meta name="description" content="Get started playing hockey with the Colorado Warriors.">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div data-header></div>
+
+<main id="main">
+  <section class="hero">
+    <div class="container hero__content">
+      <span class="eyebrow">Join the team</span>
+      <h1>Player intake</h1>
+      <p>Tell us about yourself and we’ll help you get started.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container player-intake">
+      <form class="form" id="player-intake-form" action="https://formsubmit.co/admin@coloradowarriorshockey.org" method="post">
+        <h2>Player intake form</h2>
+        <p>All questions are required. The explanation is required only if you answer no to the discharge question.</p>
+        <input type="hidden" name="_subject" value="New Colorado Warriors player intake">
+
+        <label for="first-name">First name
+          <input id="first-name" name="First name" autocomplete="given-name" required>
+        </label>
+        <label for="last-name">Last name
+          <input id="last-name" name="Last name" autocomplete="family-name" required>
+        </label>
+        <label for="player-email">Email address
+          <input id="player-email" name="email" type="email" autocomplete="email" required>
+        </label>
+        <label for="player-phone">Cell phone number
+          <input id="player-phone" name="Cell phone number" type="tel" autocomplete="tel" required>
+        </label>
+        <label for="discharge">Were you discharged/retired from the military under honorable conditions?
+          <select id="discharge" name="Discharged or retired under honorable conditions" required>
+            <option value="">Choose one</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+        </label>
+        <label for="discharge-explanation" id="discharge-explanation-label" hidden>If no, please explain
+          <textarea id="discharge-explanation" name="Discharge explanation" disabled></textarea>
+        </label>
+
+        <fieldset>
+          <legend>Do you currently have any of the following? Please check all that apply.</legend>
+          <label class="checkbox-option"><input type="checkbox" name="VA disability rating" value="0% or greater disability rating from the VA"> 0% or greater disability rating from the VA</label>
+          <label class="checkbox-option"><input type="checkbox" name="Purple Heart" value="Yes"> Purple Heart</label>
+          <label class="checkbox-option"><input type="checkbox" name="VA disability claim" value="Filed a disability claim with the VA and expect a rating to be awarded"> Filed a disability claim with the VA and expect a rating to be awarded</label>
+          <label class="checkbox-option"><input type="checkbox" name="None of the above" value="Yes" id="eligibility-none"> None of the above</label>
+        </fieldset>
+
+        <label for="skating">On a scale of 1–10, 1 being “I can’t skate” and 10 being “Pro level,” describe your skating ability
+          <select id="skating" name="Skating ability (1-10)" required>
+            <option value="">Choose a number</option>
+            <option value="1">1 – I can’t skate</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10 – Pro level</option>
+          </select>
+        </label>
+        <label for="heard-about">How did you hear about our program?
+          <textarea id="heard-about" name="How did you hear about our program" required></textarea>
+        </label>
+        <label for="gear">Do you have your own hockey gear?
+          <textarea id="gear" name="Do you have your own hockey gear" required></textarea>
+        </label>
+
+        <p>Your responses, including disability-related information, will be processed by FormSubmit and emailed to the team. You may be asked to complete a verification before they are sent.</p>
+        <noscript><p>JavaScript is required to send this form. Please email <a href="mailto:admin@coloradowarriorshockey.org">admin@coloradowarriorshockey.org</a> for assistance.</p></noscript>
+        <button class="btn" type="submit" disabled>Send player intake</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<div data-footer></div>
+<script src="main.js"></script>
+<script src="player-intake.js"></script>
+</body>
+</html>
