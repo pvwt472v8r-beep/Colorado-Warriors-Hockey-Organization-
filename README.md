@@ -4,27 +4,43 @@ New Redesign for the Colorado Warriors
 ## Contact form
 
 The Get Involved form uses FormSubmit's standard POST flow, reCAPTCHA and
-automatic response. Playing and Something else go to Stephan with Hockey
+automatic response. Something else goes to Admin with Hockey
 Operations copied; Volunteering goes to Business Operations; Sponsoring and
 Donating go to Fundraising. The routing is configured in `contact-form.js`.
 
 Before launch, submit a test for each of the three primary recipient addresses
 from the deployed site and have each recipient activate the form using the
-FormSubmit activation email. Then test all five choices with a real email address:
-confirm each recipient (including Hockey Operations for Playing and Something
-else) receives the right message, and the sender receives the automatic reply.
+FormSubmit activation email. Then test all four choices with a real email address:
+confirm each recipient (including Hockey Operations for Something else) receives
+the right message, and the sender receives the automatic reply.
 Complete any verification prompted by FormSubmit. Check spam folders if needed.
 The form needs JavaScript to route messages; without it, visitors can use the
 email link on the page.
 
+## Player intake
+
+The Play page links to `player-intake.html`. Its responses, including
+disability-related information, are processed by FormSubmit and emailed to
+Admin. JavaScript enforces the conditional discharge explanation and the
+eligibility selection; without it, visitors can email Admin for assistance.
+Activate Admin's FormSubmit address and test the form from the deployed site
+before launch using only non-sensitive test data. Complete any FormSubmit
+verification and confirm delivery; check spam if needed.
+
 ## Adding gallery photos
 
 In `photos.html`, add a `figure` inside `.gallery` with the appropriate
-`data-category` (`on-the-ice`, `community`, `tournaments`, or `locker-room`). Follow the
+`data-category` (`on-the-ice`, `community` for Events, `community-service`,
+`tournaments`, or `locker-room`). Follow the
 existing on-ice photos: wrap an `img` in
 an `<a class="gallery-photo">` linking to the full-size image, and add a
 descriptive `alt` and accessible link label. Captions are not displayed;
 the viewer groups photos by category, even when the All filter is selected.
+
+## Footer details
+
+Replace the address, EIN and tax forms placeholders in the shared footer in
+`main.js` when the accurate details and tax forms link are available.
 
 ## Adding shop logos
 
