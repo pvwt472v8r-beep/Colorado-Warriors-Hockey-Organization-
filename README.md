@@ -39,8 +39,8 @@ the viewer groups photos by category, even when the All filter is selected.
 
 ## Footer details
 
-Replace the address, EIN and tax forms placeholders in the shared footer in
-`main.js` when the accurate details and tax forms link are available.
+Replace the EIN and tax forms placeholders in the shared footer in `main.js`
+when the accurate EIN and tax forms link are available.
 
 ## Adding shop logos
 
