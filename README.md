@@ -21,11 +21,12 @@ email link on the page.
 
 The Play page links to `player-intake.html`. Its responses, including
 disability-related information, are processed by FormSubmit and emailed to
-Admin. JavaScript enforces the conditional discharge explanation and the
-eligibility selection; without it, visitors can email Admin for assistance.
-Activate Admin's FormSubmit address and test the form from the deployed site
-before launch using only non-sensitive test data. Complete any FormSubmit
-verification and confirm delivery; check spam if needed.
+Recruiter with Hockey Operations copied. JavaScript enforces the conditional
+discharge explanation and the eligibility selection; without it, visitors can
+email Recruiter for assistance. Activate the Recruiter address with FormSubmit,
+then test the form from the deployed site using only non-sensitive test data.
+Complete any FormSubmit verification and confirm delivery to both recipients;
+check spam if needed.
 
 ## Adding gallery photos
 
