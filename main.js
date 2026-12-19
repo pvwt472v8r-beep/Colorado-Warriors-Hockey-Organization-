@@ -77,7 +77,7 @@ document.querySelector('[data-footer]').outerHTML = `
   <div class="container footer-bottom">
     <div>
       <p class="copyright">&copy; 2026 Colorado Warriors Hockey · 501(c)(3) nonprofit</p>
-      <p>Address: 4419 Centennial Blvd #350<br>Colorado Springs, CO 80907<br>EIN: Coming soon<br>Tax forms: Coming soon</p>
+      <p>Address: 4419 Centennial Blvd #350<br>Colorado Springs, CO 80907<br>EIN: 86-1976971<br>Tax forms: Coming soon</p>
     </div>
     <img class="footer-logo" src="image/Warriors Logo.jpg" alt="Colorado Warriors Hockey logo">
   </div>
